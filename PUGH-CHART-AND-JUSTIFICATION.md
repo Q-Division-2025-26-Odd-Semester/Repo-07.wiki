@@ -25,3 +25,29 @@
     <td>6</td>
   </tr>
 </table>
+
+Pugh chart
+<table border="1" cellpadding="6" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Design No.</th>
+      <th>Objective</th>
+      <th>Score Allocated</th>
+      <th>Justification for the Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5">1</td>
+      <td>CONSISTENTLY</td>
+      <td>0</td>
+      <td>Its components give the output at a faster rate.</td>
+    </tr>
+    <tr>
+      <td>SPILLAGE</td>
+      <td>0</td>
+      <td>There is no or minimum spillage.</td>
+    </tr>
+    <tr>
+      <td>NO OF INPUTS</td>
+
