@@ -117,6 +117,10 @@
   </tr>
 </table>
 
+2.3 Establishing Means –Morphological Chart
+<img width="1389" height="423" alt="Screenshot 2025-10-02 231924" src="https://github.com/user-attachments/assets/4abfb9c0-bdaa-4e2e-aa17-8baced41cc89" />
+
+
 2.2 Concept Generation
 (1)Concept design table
 <table>
@@ -203,10 +207,22 @@
 </table>
 
 Concept design(1)
-![1](https://github.com/user-attachments/assets/e90d461d-deba-437d-a1bd-1dfd6d32d332)
-Concept design(2)
+![1](https://github.com/user-attachments/assets/8c892777-c205-45e9-85b1-4db2065bcff5)
+
 Concept design(2)
 
+[
+Concept design(3)
+![3](https://github.com/user-attachments/assets/6cee1108-f177-4e6a-b1f5-09cd01710156)
+
+Concept design(4)
+![4](https://github.com/user-attachments/assets/835e854e-4243-41d4-b820-fefae0c2c9fc)
+
+Concept design(5)
+![5](https://github.com/user-attachments/assets/3eb894d4-4f94-4078-8ae8-5ff5a0d6c0c7)
+
+Concept design(6)
+![6](https://github.com/user-attachments/assets/c73f813d-b866-4f42-ba08-276709bab971)
 
 
 2.2 **Function Tree**
