@@ -1,4 +1,4 @@
-**Need Statement- AUTOMATIC SNACK MIXING MACHINE**
+##Need Statement- AUTOMATIC SNACK MIXING MACHINE**
 
  1.1 Question and answer
 <table>
@@ -237,9 +237,9 @@
   </tr>
 </table>
 
-PROBLEM DEFINITION(Version 1):
+##PROBLEM DEFINITION(Version 1):
 To design a semi-automatic, cost-effective snack mixing machine that ensures hygienic preparation and precise pouring of ingredients without spillage. The machine should cater to various snack types, provide process completion indicators, and weigh quantities on demand. 
-
+##
 1.3 Identifying Constraints
 <table>
   <tr>
@@ -268,7 +268,7 @@ To design a semi-automatic, cost-effective snack mixing machine that ensures hyg
   </tr>
 </table>
 
-PROBLEM DEFINITION(Version 2): \n
+##PROBLEM DEFINITION(Version 2): \n
 It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run.
 
 1.4 Identifying functions
@@ -299,8 +299,8 @@ It must deliver at least 8 servings per hour while operating within a compact si
   </tr>
 </table>
 
-PROBLEM DEFINITION(Version 3):
+##PROBLEM DEFINITION(Version 3):
  It can handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation.
 
-**FINAL PROBLEM DEFINITION: **
+##**FINAL PROBLEM DEFINITION: **
 Design a compact, semi-automatic snack mixing machine that hygienically handles multiple ingredients with precise quantity control and zero spillage. It must deliver 250g per batch, at least 8 servings/hour, weigh ingredients on demand, and indicate process completion—while staying within ₹4000 budget, low power use, and a 1.5ft³ footprint.
