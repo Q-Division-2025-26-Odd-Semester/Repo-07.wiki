@@ -1,10 +1,29 @@
-## Pages
-- [Home](Home)
-- [TEAM INFORMATION](TEAM-INFORMATION)
-- [GATHERING PERTINENT INFORMATION](GATHERING-PERTINENT-INFORMATION)
-- [PROBLEM DEFINITION](PROBLEM-DEFINITION)
-- [CONCEPTUAL DESIGN](CONCEPTUAL-DESIGN)
-- [PUGH CHART AND JUSTIFICATION](PUGH-CHART-AND-JUSTIFICATION)
-- [FINALISED CONCEPT DESIGN](FINALISED-CONCEPT-DESIGN)
-- [PRODUCT ARCHITECTURE](PRODUCT-ARCHITECTURE)
-- [00. ED Worksheet](00.-ED-Worksheet)
+
+<h2>Repo-07 Wiki</h2>
+
+<details open>
+  <summary>Overview</summary>
+  <ul>
+    <li><a href="Home">Home</a></li>
+    <li><a href="00.-ED-Worksheet">00. ED Worksheet</a></li>
+    <li><a href="TEAM-INFORMATION">Team Information</a></li>
+    <li><a href="GATHERING-PERTINENT-INFORMATION">Gathering Pertinent Information</a></li>
+    <li><a href="PROBLEM-DEFINITION">Problem Definition</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Design Phase</summary>
+  <ul>
+    <li><a href="CONCEPTUAL-DESIGN">Conceptual Design</a></li>
+    <li><a href="PUGH-CHART-AND-JUSTIFICATION">Pugh Chart and Justification</a></li>
+    <li><a href="FINALISED-CONCEPT-DESIGN">Finalised Concept Design</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Product Development</summary>
+  <ul>
+    <li><a href="PRODUCT-ARCHITECTURE">Product Architecture</a></li>
+  </ul>
+</details>
