@@ -1,4 +1,4 @@
-2.1 **Establishing Functions**
+2.1 Establishing Functions
 <table>
   <tr>
     <th>SI. NO.</th>
@@ -214,7 +214,6 @@ Concept design(1)
 Concept design(2)
 ![2](https://github.com/user-attachments/assets/b3067ca1-2647-4cd4-9b21-39a8b6e6f817)
 
-[
 Concept design(3)
 ![3](https://github.com/user-attachments/assets/6cee1108-f177-4e6a-b1f5-09cd01710156)
 
