@@ -4,7 +4,6 @@
 <details open>
   <summary>OVERVIEW</summary>
   <ul>
-    <li><a href="Home">Home</a></li>
     <li><a href="TEAM-INFORMATION">Team Information</a></li>
     <li><a href="GATHERING-PERTINENT-INFORMATION">Gathering Pertinent Information</a></li>
     <li><a href="PROBLEM-DEFINITION">Problem Definition</a></li>
