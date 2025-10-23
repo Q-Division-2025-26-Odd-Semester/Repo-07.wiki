@@ -1,32 +1,33 @@
-- [ED Worksheet](ED%20Worksheet.md)
-- [TEAM INFORMATION](TEAM%20INFORMATION.md)
-- [GATHERING PERTINENT INFORMATION](GATHERING%20PERTINENT%20INFORMATION.md)
-- [PROBLEM DEFINITION](PROBLEM%20DEFINITION.md)
-  - [1.1 Question and answer](PROBLEM%20DEFINITION.md#11-question-and-answer)
-  - [1.2 Identifying Objectives](PROBLEM%20DEFINITION.md#12-identifying-objectives)
-  - [PROBLEM DEFINITION (Version 1)](PROBLEM%20DEFINITION.md#problem-definition-version-1)
-  - [1.3 Identifying Constraints](PROBLEM%20DEFINITION.md#13-identifying-constraints)
-  - [PROBLEM DEFINITION (Version 2)](PROBLEM%20DEFINITION.md#problem-definition-version-2)
-  - [1.4 Identifying functions](PROBLEM%20DEFINITION.md#14-identifying-functions)
-  - [PROBLEM DEFINITION (Version 3)](PROBLEM%20DEFINITION.md#problem-definition-version-3)
-  - [FINAL PROBLEM DEFINITION](PROBLEM%20DEFINITION.md#final-problem-definition)
-- [CONCEPTUAL DESIGN](CONCEPTUAL%20DESIGN.md)
-  - [2.1 Establishing Functions](CONCEPTUAL%20DESIGN.md#21-establishing-functions)
-  - [2.2 Concept Generation](CONCEPTUAL%20DESIGN.md#22-concept-generation)
-  - [2.3 Establishing Means – Morphological Chart](CONCEPTUAL%20DESIGN.md#23-establishing-means-morphological-chart)
-  - [Concept design(1)](CONCEPTUAL%20DESIGN.md#concept-design1)
-  - [Concept design(2)](CONCEPTUAL%20DESIGN.md#concept-design2)
-  - [Concept design(3)](CONCEPTUAL%20DESIGN.md#concept-design3)
-  - [Concept design(4)](CONCEPTUAL%20DESIGN.md#concept-design4)
-  - [Concept design(5)](CONCEPTUAL%20DESIGN.md#concept-design5)
-  - [Concept design(6)](CONCEPTUAL%20DESIGN.md#concept-design6)
-  - [PUGH CHART AND JUSTIFICATION](CONCEPTUAL%20DESIGN.md#pugh-chart-and-justification)
-  - [FINALISED CONCEPT DESIGN](CONCEPTUAL%20DESIGN.md#finalised-concept-design)
-- [PRODUCT ARCHITECTURE](PRODUCT%20ARCHITECTURE.md)
-  - [3.1 Function Tree](PRODUCT%20ARCHITECTURE.md#31-function-tree)
-  - [3.2 Function Clustering](PRODUCT%20ARCHITECTURE.md#32-function-clustering)
-  - [3.3 Subsystem](PRODUCT%20ARCHITECTURE.md#33-subsystem)
+<h2>Repo-07 Wiki</h2>
 
+<details open>
+  <summary>OVERVIEW</summary>
+  <ul>
+    <li><a href="TEAM-INFORMATION">TEAM-INFORMATION</a></li>
+    <li><a href="GATHERING-PERTINENT-INFORMATION">GATHERING-PERTINENT-INFORMATION</a></li>
+    <li><a href="PROBLEM-DEFINITION">PROBLEM-DEFINITION</a></li>
+  </ul>
+</details>
 
+<details>
+  <summary>DESIGN PHASE</summary>
+  <ul>
+    <li><a href="CONCEPTUAL-DESIGN">CONCEPTUAL-DESIGN</a></li>
+    <li><a href="PUGH-CHART-AND-JUSTIFICATION">PUGH-CHART-AND-JUSTIFICATION</a></li>
+    <li><a href="FINALISED-CONCEPT-DESIGN">FINALISED-CONCEPT-DESIGN</a></li>
+  </ul>
+</details>
 
+<details>
+  <summary>PRODUCT ARCHITECTURE</summary>
+  <ul>
+    <li><a href="PRODUCT-ARCHITECTURE">PRODUCT-ARCHITECTURE</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>ED WORKSHEET</summary>
+  <ul>
+    <li><a href="ED Worksheet">ED Worksheet</a></li>
+  <ul>
 
