@@ -2,7 +2,7 @@
 <h2>Repo-07 Wiki</h2>
 
 <details open>
-  <summary>Overview</summary>
+  <summary>OVERVIEW</summary>
   <ul>
     <li><a href="Home">Home</a></li>
     <li><a href="00.-ED-Worksheet">00. ED Worksheet</a></li>
@@ -13,7 +13,7 @@
 </details>
 
 <details>
-  <summary>Design Phase</summary>
+  <summary>DESIGN PHASE</summary>
   <ul>
     <li><a href="CONCEPTUAL-DESIGN">Conceptual Design</a></li>
     <li><a href="PUGH-CHART-AND-JUSTIFICATION">Pugh Chart and Justification</a></li>
@@ -22,7 +22,7 @@
 </details>
 
 <details>
-  <summary>Product Development</summary>
+  <summary>PRODUCT ARCHITECTURE</summary>
   <ul>
     <li><a href="PRODUCT-ARCHITECTURE">Product Architecture</a></li>
   </ul>
