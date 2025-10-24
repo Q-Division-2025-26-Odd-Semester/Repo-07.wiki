@@ -114,32 +114,22 @@ To design a semi-automatic, cost-effective snack mixing machine that ensures hyg
 It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run.
 
 1.4 Identifying functions
-<table>
-  <tr>
-    <th>SI. NO.</th>
-    <th>FUNCTIONS</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Multi-ingredient handling</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Quantity Adjustment</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Mixing of all ingredients</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Without Spillage or Wastage</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td>Give an indication after completion</td>
-  </tr>
+<table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 70%;">
+  <thead style="background-color: #f2f2f2;">
+    <tr>
+      <th>SI. NO.</th>
+      <th>Functions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Handles multi-ingredient</td></tr>
+    <tr><td>2</td><td>Adjusts quantity</td></tr>
+    <tr><td>3</td><td>Mixes all ingredients</td></tr>
+    <tr><td>4</td><td>No spillage</td></tr>
+    <tr><td>5</td><td>Gives an indication after completion</td></tr>
+  </tbody>
 </table>
+
 
 ##PROBLEM DEFINITION(Version 3):
  It can handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation.
