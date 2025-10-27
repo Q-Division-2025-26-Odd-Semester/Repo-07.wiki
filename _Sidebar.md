@@ -1,6 +1,11 @@
 <h2>Repo-07 Wiki</h2>
 
 <details>
+  <summary><a href="ED Worksheet">ED WORKSHEET</a></summary>
+ </ul>
+</details> 
+
+<details>
   <summary><a href="TEAM INFORMATION.">(1) TEAM INFORMATION</a></summary>
  </ul>
 </details>
