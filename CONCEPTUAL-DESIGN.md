@@ -131,6 +131,7 @@
 
 
 ### Concept design(2)
+![cd2](https://github.com/user-attachments/assets/aba44b7a-5ae1-4d77-a161-a8bc42b4b697)
 
 
 ### Concept design(3)
