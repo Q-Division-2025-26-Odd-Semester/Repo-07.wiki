@@ -5,12 +5,13 @@
 <img width="1305" height="817" alt="Screenshot 2025-10-17 011020" src="https://github.com/user-attachments/assets/0079caa2-4f90-41d2-a573-70a3b9626c8f" />
 
 ## 5.3 SUBSYSTEM
-<!-- Subsystem 1 -->
-<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:25px;width:100%;border:1px solid #ccc;">
-  <caption style="font-weight:bold;padding:8px;">Subsystem 1</caption>
+
+
+<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:20px;width:100%;border:1px solid #ccc;">
+  <caption style="font-weight:bold;padding:8px;">Subsystem 1 - INPUT MECHANISM</caption>
   <thead style="background:#f3f3f3;">
     <tr>
-      <th style="border:1px solid #ccc;padding:6px;"> </th>
+      <th style="border:1px solid #ccc;padding:6px;"></th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 1</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 2</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 3</th>
@@ -18,18 +19,17 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td></td><td></td><td></td><td>YES</td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td></td><td>YES</td><td>YES</td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
   </tbody>
 </table>
 
-<!-- Subsystem 2 -->
-<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:25px;width:100%;border:1px solid #ccc;">
-  <caption style="font-weight:bold;padding:8px;">Subsystem 2</caption>
+<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:20px;width:100%;border:1px solid #ccc;">
+  <caption style="font-weight:bold;padding:8px;">Subsystem 2 - CONTROL-DISPENSING MECHANISM</caption>
   <thead style="background:#f3f3f3;">
     <tr>
-      <th style="border:1px solid #ccc;padding:6px;"> </th>
+      <th style="border:1px solid #ccc;padding:6px;"></th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 2</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 1</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 3</th>
@@ -37,18 +37,18 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td></td><td></td><td>YES</td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td></td><td>YES</td><td>YES</td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td></td><td></td><td></td><td>YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
   </tbody>
 </table>
 
-<!-- Subsystem 3 -->
-<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:25px;width:100%;border:1px solid #ccc;">
-  <caption style="font-weight:bold;padding:8px;">Subsystem 3</caption>
+
+<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:20px;width:100%;border:1px solid #ccc;">
+  <caption style="font-weight:bold;padding:8px;">Subsystem 3 - OUTPUT MECHANISM</caption>
   <thead style="background:#f3f3f3;">
     <tr>
-      <th style="border:1px solid #ccc;padding:6px;"> </th>
+      <th style="border:1px solid #ccc;padding:6px;"></th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 3</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 1</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 2</th>
@@ -56,18 +56,18 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td></td><td></td><td>YES</td><td>YES</td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td></td><td>YES</td><td></td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td></td><td></td><td>YES</td><td></td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
   </tbody>
 </table>
 
-<!-- Subsystem 4 -->
-<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:25px;width:100%;border:1px solid #ccc;">
-  <caption style="font-weight:bold;padding:8px;">Subsystem 4</caption>
+
+<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:20px;width:100%;border:1px solid #ccc;">
+  <caption style="font-weight:bold;padding:8px;">Subsystem 4 - POWER SOURCE</caption>
   <thead style="background:#f3f3f3;">
     <tr>
-      <th style="border:1px solid #ccc;padding:6px;"> </th>
+      <th style="border:1px solid #ccc;padding:6px;"></th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 4</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 1</th>
       <th style="border:1px solid #ccc;padding:6px;">Subsystem 2</th>
@@ -75,9 +75,9 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td>YES</td><td>YES</td><td>YES</td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td>YES</td><td>YES</td><td>YES</td><td></td></tr>
-    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td>YES</td><td>YES</td><td>YES</td><td></td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Spatial</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Data</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">YES</td><td style="border:1px solid #ccc;padding:6px;">YES</td></tr>
+    <tr><td style="border:1px solid #ccc;padding:6px;">Material</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td><td style="border:1px solid #ccc;padding:6px;">NO</td></tr>
   </tbody>
 </table>
 
