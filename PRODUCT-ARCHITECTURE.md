@@ -1,11 +1,10 @@
-3.1 **Function Tree**
-
+## 5.1 FUNCTION TREE
 <img width="602" height="362" alt="eee" src="https://github.com/user-attachments/assets/19a0eae7-a099-4470-b3b1-92e50753123b" />
 
-3.2 **Function Clustering**
+## 5.2 FUNCTION CLUSTERING
 <img width="1305" height="817" alt="Screenshot 2025-10-17 011020" src="https://github.com/user-attachments/assets/0079caa2-4f90-41d2-a573-70a3b9626c8f" />
 
-3.3 **Subsystem**
+## 5.3 SUBSYSTEM
 <!-- Subsystem 1 -->
 <table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin-bottom:25px;width:100%;border:1px solid #ccc;">
   <caption style="font-weight:bold;padding:8px;">Subsystem 1</caption>
