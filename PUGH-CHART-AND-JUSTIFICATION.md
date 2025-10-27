@@ -1,4 +1,4 @@
-##Assigning the weightage
+## ASSIGNING THE WEIGHTAGE
 <table border="1">
   <tr>
     <th>Objectives</th>
@@ -26,7 +26,7 @@
   </tr>
 </table>
 
-Pugh chart
+## PUGH CHART
 <table border="1">
   <tr>
     <th>Design Objectives</th>
@@ -121,6 +121,6 @@ Pugh chart
 </table>
 
 
-JUSTIFICATION TABLE
+## JUSTIFICATION TABLE
 
 <img width="1850" height="557" alt="Screenshot 2025-10-17 144324" src="https://github.com/user-attachments/assets/500b2bc4-bf49-4630-b57b-d731bf365ff0" />
