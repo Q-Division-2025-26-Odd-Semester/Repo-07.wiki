@@ -1,4 +1,4 @@
-2.1 Establishing Functions
+ ## 2.1 ESTABLISHING FUNCTIONS
 <table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 100%;">
   <thead style="background-color: #f2f2f2;">
     <tr>
@@ -35,13 +35,13 @@
 </table>
 
 
-2.2 Establishing Means –Morphological Chart
+## 2.2 ESTABLISHING MEANS- MORPHOLOGICAL CHART
 <img width="1389" height="423" alt="Screenshot 2025-10-02 231924" src="https://github.com/user-attachments/assets/4abfb9c0-bdaa-4e2e-aa17-8baced41cc89" />
 
 
-2.3 Concept Generation
+## 2.3 CONCEPT GENERATION
 
-(1)Concept design table
+### ->Concept design table
 <table>
   <tr>
     <th>Serial No.</th>
@@ -125,23 +125,28 @@
   </tr>
 </table>
 
-Concept design(1)
-![11](https://github.com/user-attachments/assets/90dd5d62-e45c-44f7-b9eb-52d44cdd74f4)
+
+### Concept design(1)
+![cd1](https://github.com/user-attachments/assets/cf0ee010-8227-4600-a6d2-69c4fd5ae3d4)
 
 
-Concept design(2)
-![2](https://github.com/user-attachments/assets/b3067ca1-2647-4cd4-9b21-39a8b6e6f817)
+### Concept design(2)
 
-Concept design(3)
-![3](https://github.com/user-attachments/assets/6cee1108-f177-4e6a-b1f5-09cd01710156)
 
-Concept design(4)
-![4](https://github.com/user-attachments/assets/835e854e-4243-41d4-b820-fefae0c2c9fc)
+### Concept design(3)
+![cd3](https://github.com/user-attachments/assets/410915b4-b50b-494e-8eb5-69e9ffc7ab85)
 
-Concept design(5)
-![5](https://github.com/user-attachments/assets/3eb894d4-4f94-4078-8ae8-5ff5a0d6c0c7)
 
-Concept design(6)
-![6](https://github.com/user-attachments/assets/c73f813d-b866-4f42-ba08-276709bab971)
+### Concept design(4)
+![cd4](https://github.com/user-attachments/assets/6f08bc74-afe9-48ce-ae24-be1c684bc29e)
+
+
+### Concept design(5)
+![cd5](https://github.com/user-attachments/assets/da540dc5-ff2d-4cb2-a470-0d1eb3ba64d9)
+
+
+### Concept design(6)
+![cd6](https://github.com/user-attachments/assets/789584b1-22c8-4dd2-b7ce-7552a022acae)
+
 
 
