@@ -124,6 +124,7 @@ It must deliver at least 8 servings per hour while operating within a compact si
   </thead>
   <tbody>
     <tr><td>1</td><td>Handles multi-ingredient</td></tr>
+    <tr><td>1</td><td>Consistency</td></tr>
     <tr><td>2</td><td>Adjusts quantity</td></tr>
     <tr><td>3</td><td>Mixes all ingredients</td></tr>
     <tr><td>4</td><td>No spillage</td></tr>
@@ -133,7 +134,7 @@ It must deliver at least 8 servings per hour while operating within a compact si
 
 
 ## PROBLEM DEFINITION(Version 3):
- It can handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation.
+To design a semi-automatic, cost-effective snack mixing machine that ensures hygienic preparation and precise pouring of ingredients without spillage. The machine should cater to various snack types, provide process completion indicators, and weigh quantities on demand.  It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run. It should work consistently and should handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation.
 
 ## FINAL PROBLEM DEFINITION: 
-To design a semi-automatic, cost-effective snack mixing machine that ensures hygienic preparation and precise pouring of ingredients without spillage. The machine should cater to various snack types, provide process completion indicators, and weigh quantities on demand. It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run. It can handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation.
+To design a semi-automatic, cost-effective snack mixing machine that ensures hygienic preparation and precise pouring of ingredients without spillage. The machine should cater to various snack types, provide process completion indicators, and weigh quantities on demand. It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run. It can handle multiple ingredients with precise quantity control tailored to recipe requirements. The system must ensure zero spillage or wastage during the mixing and dispensing process. It should provide a clear indication upon successful completion of each batch or operation with consistency.
