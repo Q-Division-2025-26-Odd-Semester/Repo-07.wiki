@@ -124,7 +124,7 @@ It must deliver at least 8 servings per hour while operating within a compact si
   </thead>
   <tbody>
     <tr><td>1</td><td>Handles multi-ingredient</td></tr>
-    <tr><td>1</td><td>Consistency</td></tr>
+    <tr><td>1</td><td>Works consistently</td></tr>
     <tr><td>2</td><td>Adjusts quantity</td></tr>
     <tr><td>3</td><td>Mixes all ingredients</td></tr>
     <tr><td>4</td><td>No spillage</td></tr>
