@@ -1,8 +1,7 @@
 ## 4.1 FINALISED CONCEPT DESIGN
 
  
-![11](https://github.com/user-attachments/assets/c930ece3-0c59-4874-8a74-3a243e4fe821)
-
+![cd1](https://github.com/user-attachments/assets/180c83a1-95b9-469b-9095-bbc5022df389)
 
 ## ✅4.2 Why THIS PROTOTYPE Is Special and Effective
 1.   *Servo motor valves
