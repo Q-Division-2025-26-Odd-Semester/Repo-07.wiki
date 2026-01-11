@@ -112,7 +112,7 @@ To design a semi-automatic, cost-effective snack mixing machine that ensures hyg
 </table>
 
 ## PROBLEM DEFINITION(Version 2): 
-It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run.
+To design a semi-automatic, cost-effective snack mixing machine that ensures hygienic preparation and precise pouring of ingredients without spillage. The machine should cater to various snack types, provide process completion indicators, and weigh quantities on demand.  It must deliver at least 8 servings per hour while operating within a compact size of 1.5ft³, low power consumption, and a strict budget of ₹4000 and have capacity of making 250 grams at 1 run.
 
 ## 1.4 IDENTIFYING FUNCTIONS
 <table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 70%;">
