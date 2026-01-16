@@ -36,7 +36,7 @@
 
 
 ## 2.2 ESTABLISHING MEANS- MORPHOLOGICAL CHART
-<img width="1389" height="423" alt="Screenshot 2025-10-02 231924" src="https://github.com/user-attachments/assets/4abfb9c0-bdaa-4e2e-aa17-8baced41cc89" />
+<img width="1817" height="514" alt="Screenshot 2026-01-17 004550" src="https://github.com/user-attachments/assets/36ea8e31-368f-4dfe-a20a-597798cd2795" />
 
 
 ## 2.3 CONCEPT GENERATION
@@ -83,28 +83,10 @@
     <td>Rotating paddles</td>
     <td>Spiral stirrer</td>
   </tr>
+  
+  
   <tr>
     <td>4</td>
-    <td>QUANTITY WEIGHING</td>
-    <td>Load Cell (with optical backup)</td>
-    <td>Load cell sensor</td>
-    <td>IR Sensor</td>
-    <td>IR sensor</td>
-    <td>Load cell sensors</td>
-    <td>Load cell sensor</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td>OUTPUT INDICATOR</td>
-    <td>Simple Keypad Interface</td>
-    <td>Buzzer</td>
-    <td>LCD display</td>
-    <td>LCD display</td>
-    <td>LED light</td>
-    <td>LED light</td>
-  </tr>
-  <tr>
-    <td>6</td>
     <td>POWER SOURCE</td>
     <td>Mains Power</td>
     <td>AC Supply</td>
@@ -114,9 +96,9 @@
     <td>AC supply</td>
   </tr>
   <tr>
-    <td>7</td>
+    <td>5</td>
     <td>USER INTERFACE</td>
-    <td>LED + push buttons</td>
+    <td>Web based interface</td>
     <td>LED + push buttons</td>
     <td>Touchscreen</td>
     <td>Touchscreen</td>
