@@ -4,8 +4,8 @@
 ![Final](https://github.com/user-attachments/assets/32a6e469-344e-4420-b7f9-23bfa8be8a98)
 
 
-## ✅4.2 Why THIS PROTOTYPE Is Special and Effective
-1.   *Servo motor valves
+## 4.2 Why THIS PROTOTYPE Is Special and Effective
+1.   * Servo motor valves
 
 * Provide precise control over ingredient or air flow.
 
@@ -17,26 +17,14 @@
 
 * Deliver consistent texture and quality in snack blending.
 
-3.   * Load Cell
+3.   * Simple Web Based Interface
 
-* Measures weight in real-time.
-
-* Enables automated feedback for accurate ingredient proportions.
-
-4.   * Simple Keypad Interface
-
-* Allows users to input settings like quantity, speed, or mode.
+* Allows users to sellect the required ingredient .
 
 * Offers easy programmability without complex software.
 
-5.    * Mains Power
+4.    * Mains Power
 
 * Supplies stable and continuous electricity.
 
 * Supports high-power components for reliable operation.
-
-6.   * Push Buttons
-
-* Provide manual control for start/stop or emergency actions.
-
-* Add intuitive, tactile interaction and safety.
