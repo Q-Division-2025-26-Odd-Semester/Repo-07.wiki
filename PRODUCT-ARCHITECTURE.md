@@ -1,7 +1,23 @@
 <!DOCTYPE html>
 <html>
 
+
+<h1>FUNCTION TREE</h1>
+<img width="880" height="556" alt="Screenshot 2026-01-16 235614" src="https://github.com/user-attachments/assets/5ca73661-005d-4268-b2f2-a3c4e4f98aae" />
+
+<h1>FUNCTIONAL CLUSTERING
+<img width="881" height="724" alt="Screenshot 2026-01-17 001004" src="https://github.com/user-attachments/assets/f4fe1244-c436-4e03-b2cb-6bd383d38ad4" />
+<br>
+<br>
+
+
+<h1>SUBSYSTEM INTERACTION ANALYSIS
+
+</body>
+</html>
+
 <body>
+<br>
 
 <table>
   <caption>INPUT MECHANISM</caption>
@@ -30,7 +46,7 @@
     <td>NO</td>
   </tr>
 </table>
-
+<br>
 <table>
   <caption>INGREDIENT HANDLING UNIT</caption>
   <tr>
@@ -58,6 +74,7 @@
     <td>NO</td>
   </tr>
 </table>
+<br>
 
 <table>
   <caption>MIXING UNIT</caption>
@@ -87,6 +104,7 @@
   </tr>
 </table>
 
+<br>
 <table>
   <caption>POWER SOURCE</caption>
   <tr>
