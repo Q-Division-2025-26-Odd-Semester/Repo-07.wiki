@@ -36,7 +36,8 @@
 
 
 ## 2.2 ESTABLISHING MEANS- MORPHOLOGICAL CHART
-<img width="1817" height="514" alt="Screenshot 2026-01-17 004550" src="https://github.com/user-attachments/assets/36ea8e31-368f-4dfe-a20a-597798cd2795" />
+<img width="1820" height="523" alt="Screenshot 2026-01-17 004943" src="https://github.com/user-attachments/assets/9feb64b8-791e-42ea-8547-b04b7abf8e74" />
+
 
 
 ## 2.3 CONCEPT GENERATION
