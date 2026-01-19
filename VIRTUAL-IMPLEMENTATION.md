@@ -1,4 +1,4 @@
-# (7.1) 2D SKETCHES
+# (8.1) 2D SKETCHES
 
 ## Ingredient Dispensing unit
 <img width="650" height="1040" alt="image" src="https://github.com/user-attachments/assets/b1119725-3716-4b97-90e7-48a33c570708" />
@@ -11,7 +11,7 @@
 
 
 
-# (7.2) 3D SKETCHES
+# (8.2) 3D SKETCHES
 
 ## Ingredient Dispensing unit
 <img width="775" height="1040" alt="image" src="https://github.com/user-attachments/assets/c7289465-8a20-4786-91a7-7c92bca3e561" />
@@ -42,13 +42,13 @@
 <img width="610" height="685" alt="image" src="https://github.com/user-attachments/assets/9ed4b6c3-a2c7-4804-930a-0a83faf027fe" />
 
 
-# (7.3) CIRCUIT 
+# (8.3) CIRCUIT 
 <img width="1222" height="610" alt="image" src="https://github.com/user-attachments/assets/2ef00e5a-2d7b-4c5b-8381-06a492cf1aee" />
 
-# (7.4) FLOW CHART
+# (8.4) FLOW CHART
 <img width="516" height="838" alt="image" src="https://github.com/user-attachments/assets/17395e56-f4fb-42d2-aff6-59e1a32e2e7a" />
 
-# (7.5) BILL OF MATERIALS
+# (8.5) BILL OF MATERIALS
 ## Bill of Materials (BOM)
 
 | Sl. No. | Part Name / Drawing | Person Responsible | Name of the Material | Specification | Qty | Fabrication Process |
