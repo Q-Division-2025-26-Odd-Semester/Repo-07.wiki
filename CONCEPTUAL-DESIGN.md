@@ -12,8 +12,8 @@
     <tr><td>2</td><td>Flavor distributes evenly throughout</td><td>Portability</td></tr>
     <tr><td>3</td><td>Saves Time</td><td>Can open machine easily for minor repairs</td></tr>
     <tr><td>4</td><td>Simple to Operate</td><td>Option for multi-flavours</td></tr>
-    <tr><td>5</td><td>Give Alerts</td><td>Economically profitable compared to large industrial scale mixing (reduces transportation cost from factories)</td></tr>
-    <tr><td>6</td><td>Hygienic process</td><td>Does not create noise pollution</td></tr>
+    <tr><td>5</td><td>Hygienic process</td><td>Economically profitable compared to large industrial scale mixing (reduces transportation cost from factories)</td></tr>
+    <tr><td>6</td><td></td><td>Does not create noise pollution</td></tr>
     <tr><td>7</td><td></td><td>Easy for cleaning</td></tr>
     <tr><td>8</td><td></td><td>Less maintenance cost</td></tr>
     <tr><td>9</td><td></td><td>Deliverable to long distance places</td></tr>
