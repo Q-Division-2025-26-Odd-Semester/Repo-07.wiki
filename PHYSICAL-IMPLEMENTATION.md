@@ -20,8 +20,7 @@
 <img width="848" height="478" alt="image" src="https://github.com/user-attachments/assets/635075be-929b-48ba-916a-1479e2343f01" />
 
 # 9.4 FINAL MODEL
-<img width="1046" height="1125" alt="image" src="https://github.com/user-attachments/assets/af10e003-dfdb-4bf7-823b-f1d5d7de229c" />
-
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/db148510-5f19-458e-8f49-5672c2329836" />
 
 # 9.5 BOM SHEET
 <img width="961" height="1280" alt="image" src="https://github.com/user-attachments/assets/f1ad184b-af39-463c-9543-2337225c3850" />
