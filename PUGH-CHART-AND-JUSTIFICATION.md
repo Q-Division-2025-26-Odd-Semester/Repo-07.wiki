@@ -124,3 +124,6 @@
 ## 3.3 JUSTIFICATION TABLE
 
 <img width="1850" height="557" alt="Screenshot 2025-10-17 144324" src="https://github.com/user-attachments/assets/500b2bc4-bf49-4630-b57b-d731bf365ff0" />
+</td>
+</td>
+JUSTIFICTION IN SIMPLE WORDS:   This model uses servo motor valves to precisely control ingredient flow for accurate dispensing. Rotating paddles ensure uniform mixing of snacks through consistent mechanical agitation. A load cell measures ingredient weight in real time, enabling automated portion control. Simple key interface allows easy operation with minimal user training. LED push buttons provide intuitive control and visual feedback for user interaction. Mains power supplies stable energy to all electrical components for continuous operation. Together, these components create a semi-automatic system that is efficient, reliable, and user-friendly.
