@@ -64,18 +64,14 @@
   </tr>
   <tr>
     <td>5</td>
-    <td>Stainless steel body</td>
-  </tr>
-  <tr>
-    <td>6</td>
     <td>Changing of RPM</td>
   </tr>
   <tr>
-    <td>7</td>
+    <td>6</td>
     <td>Customised snack mixer</td>
   </tr>
   <tr>
-    <td>8</td>
+    <td>7</td>
     <td>Reduces human effort</td>
   </tr>
 </table>
@@ -123,8 +119,7 @@ To design a semi-automatic, cost-effective snack mixing machine that ensures hyg
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td>Handles multi-ingredient</td></tr>
-    <tr><td>1</td><td>Works consistently</td></tr>
+    <tr><td>1</td><td>consistently</td></tr>
     <tr><td>2</td><td>Adjusts quantity</td></tr>
     <tr><td>3</td><td>Mixes all ingredients</td></tr>
     <tr><td>4</td><td>Reduce spillage during mixing</td></tr>
