@@ -48,6 +48,27 @@
 # (7.4) FLOW CHART
 <img width="516" height="838" alt="image" src="https://github.com/user-attachments/assets/17395e56-f4fb-42d2-aff6-59e1a32e2e7a" />
 
+# (7.5) BILL OF MATERIALS
+## Bill of Materials (BOM)
+
+| Sl. No. | Part Name / Drawing | Person Responsible | Name of the Material | Specification | Qty | Fabrication Process |
+|-------:|---------------------|--------------------|----------------------|---------------|-----|---------------------|
+| 1 | Ingredient dispensing container | Tejaswi Tandel | Acrylic sheet | 18 cm × 17 cm × 8 cm | 1 | Laser cutting and bending |
+| 2 | Mixing container | Sushma Shet | Acrylic sheet | 10 cm × 9.3 cm × 10 cm | 1 | Laser cutting and bending |
+| 3 | Dispensing servos (ingredient flaps) | Preetam Desai | Metal geared micro servo | 4.8 – 6.0 V, 45 RPM | 4 | Off-the-shelf (OTS) |
+| 4 | Dispensing mechanism hinges | Mahantesh H M | Stainless steel mini hinges | 50 mm diameter, 4 mm thick | 4 | Off-the-shelf (OTS) |
+| 5 | Conveyor drive DC motor | Sherwin Jonathan | DC geared motor | 12 V, 45 RPM | 1 | Off-the-shelf (OTS) |
+| 6 | Mixing / paddle motor | Preetam Desai | DC geared motor | 12 V, 60 RPM | 1 | Off-the-shelf (OTS) |
+| 7 | Rotating paddles | Sushma Shet | Acrylic | Width: 30 mm, Depth: 100 mm | 1 | Local fabrication |
+| 8 | Microcontroller | Tejaswi Tandel | ESP32 | Wi-Fi + Bluetooth | 1 | Off-the-shelf (OTS) |
+| 9 | Conveyor belt | Sherwin Jonathan | PVC belt | 17 cm × 16 cm × 0.5 cm | 1 | Off-the-shelf (OTS) |
+|10 | Timing belt (motor to roller) | Sainath M | GT2 belt | 200 mm closed loop | 1 | Off-the-shelf (OTS) |
+|11 | Shaft for driven pulley | Sherwin Jonathan | Stainless steel rod | 3–4 mm diameter | 1 | Readily available |
+|12 | Conveyor base | Sherwin Jonathan | HDPE / Rigid PVC | 17 cm × 16 cm × 0.5 cm | 1 | Laser cutting |
+|13 | Screws, nuts & spacers | Sushma Shet | SS fasteners | M3 screws + 10 mm spacers | Set | Off-the-shelf (OTS) |
+|14 | Jumper wires (M–M) | Mahantesh H M | Stranded copper wire | 2.54 mm pitch, 10 cm | 10 | Off-the-shelf (OTS) |
+|15 | Jumper wires (F–M) | Mahantesh H M | Stranded copper wire | 2.54 mm pitch, 10 cm | 12 | Off-the-shelf (OTS) |
+|16 | Jumper wires (F–F) | Mahantesh H M | Stranded copper wire | 2.54 mm pitch, 10 cm | 12 | Off-the-shelf (OTS) |
 
 
 
