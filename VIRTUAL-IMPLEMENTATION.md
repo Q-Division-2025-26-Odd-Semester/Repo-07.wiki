@@ -31,9 +31,9 @@
 <img width="1280" height="657" alt="image" src="https://github.com/user-attachments/assets/f7036fe5-cd75-48a6-958a-43a536559d18" />
 
 ## Mixing Drum
-<img width="830" height="1028" alt="image" src="https://github.com/user-attachments/assets/a0f47dc4-2cdd-4415-b684-be15d8adb3f5" />
+
 <img width="696" height="1040" alt="image" src="https://github.com/user-attachments/assets/995e32a1-d550-4e59-ad58-4ac7c49ce0c1" />
-<img width="1280" height="816" alt="image" src="https://github.com/user-attachments/assets/1db467f2-85c8-42bd-a928-fa57d92dfd80" />
+<img width="563" height="550" alt="image" src="https://github.com/user-attachments/assets/9be01f46-2d9f-4e04-98a1-275c7bb6ae62" />
 
 
 
