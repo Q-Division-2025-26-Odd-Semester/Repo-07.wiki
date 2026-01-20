@@ -53,3 +53,9 @@
   <summary><a href="SUSTAINABILITY CALCULATIONS">(10) SUSTAINABILITY CALCULATIONS</a></summary>
  </ul>
 </details>
+
+<details>
+  <summary><a href="MOTOR AND ADAPTER SELECTION">(11) MOTOR AND ADAPTER SELECTION</a></summary>
+ </ul>
+</details>
+
